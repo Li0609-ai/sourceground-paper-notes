@@ -1,0 +1,6 @@
+{
+  "case_id": "demo-synthetic-001",
+  "title": "Synthetic interface demonstration (not a formal case)",
+  "paper_file": "paper.md",
+  "task": "Read the supplied synthetic report. Produce section-aligned structured notes that distinguish reported findings from inference, omissions and uncertainty. Return result.json with the original case_id and the required note fields."
+}

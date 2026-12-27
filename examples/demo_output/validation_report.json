@@ -1,0 +1,46 @@
+{
+  "schema": "sourceground.validation/1.0",
+  "validator_version": "1.3.0",
+  "valid": true,
+  "status": "success",
+  "case_id": "demo-synthetic-001",
+  "source": {
+    "file_name": "paper.md",
+    "suffix": ".md",
+    "bytes": 4781,
+    "sha256": "c61450bfa5b5db6e5e85cb965cdd466365fd35e8fc805a31c75273c8cb514cbb"
+  },
+  "extraction_status": "ok",
+  "pack_schema": "sourceground.pack/1.0",
+  "case_contract_present": false,
+  "checks": {
+    "evidence_total": 25,
+    "quote_matched": 25,
+    "unverified_visual": 0,
+    "anchor_missing": 0,
+    "quote_mismatch": 0
+  },
+  "stats": {
+    "dimension_claim_counts": {
+      "research_question": 2,
+      "data_and_materials": 2,
+      "methods_and_conditions": 6,
+      "main_results": 5,
+      "conclusions": 4,
+      "limitations": 6
+    },
+    "section_count": 10,
+    "knowledge_point_count": 4,
+    "uncertainty_count": 4,
+    "claim_count": 43
+  },
+  "errors": [],
+  "warnings": [],
+  "scope_limit": "Automated checks establish anchor existence and normalized quote containment, not semantic entailment, statistics, or peer-review validity. Check notes.md and rendered figures/formulas manually.",
+  "elapsed_s": 0.006,
+  "artifacts": [
+    "result.json",
+    "notes.md",
+    "validation_report.json"
+  ]
+}

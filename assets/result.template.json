@@ -1,0 +1,131 @@
+{
+  "_usage__READ_AND_DELETE": [
+    "TEMPLATE ONLY: copy to /app/work/note_draft.json and replace every __REPLACE_ME__ / placeholder. Do not submit unchanged.",
+    "IDs for claims, sections, knowledge points and uncertainties are optional; finalize.py assigns deterministic IDs when absent. Evidence IDs must be assigned by the author.",
+    "Keep only facets that actually apply to a section. Do not copy this template's generic wording into a real paper's notes.",
+    "The exact input case_id and case.json output_contract requirements override these examples."
+  ],
+  "schema_version": "sourceground.notes/1.0",
+  "case_id": "__REPLACE_ME__ actual input case_id",
+  "status": "__REPLACE_ME__ success | partial | unreadable | refused | error",
+  "status_reason": "__REPLACE_ME__ concrete reason tied to the actual run/extraction/coverage",
+  "note_language": "zh-CN",
+  "paper_card": {
+    "title": "__REPLACE_ME__ or null",
+    "authors": ["__REPLACE_ME__"],
+    "year": "__REPLACE_ME__ or null",
+    "venue": "__REPLACE_ME__ or null",
+    "doi": "__REPLACE_ME__ or null",
+    "study_type": "__REPLACE_ME__ or null",
+    "evidence_ids": ["E001"],
+    "missing_fields": ["__REPLACE_ME__ only fields genuinely not reported/not present__"]
+  },
+  "research_question": [
+    {
+      "text": "__REPLACE_ME__ what the study actually asks",
+      "evidence_ids": ["E001"],
+      "status": "reported"
+    }
+  ],
+  "data_and_materials": [
+    {
+      "text": "__REPLACE_ME__ sample/data/materials and actual scope; or a labeled not_reported/not_applicable claim with search_scope",
+      "evidence_ids": ["E001"],
+      "status": "reported"
+    }
+  ],
+  "methods_and_conditions": [
+    {
+      "text": "__REPLACE_ME__ design, comparison, conditions and key operational choices",
+      "evidence_ids": ["E001"],
+      "status": "reported"
+    }
+  ],
+  "main_results": [
+    {
+      "text": "__REPLACE_ME__ result with its comparison/conditions and key uncertainty; no invented numbers",
+      "evidence_ids": ["E001"],
+      "status": "reported"
+    }
+  ],
+  "conclusions": [
+    {
+      "text": "__REPLACE_ME__ authors' conclusion with stated scope",
+      "evidence_ids": ["E001"],
+      "status": "reported"
+    }
+  ],
+  "limitations": [
+    {
+      "text": "__REPLACE_ME__ actual stated limitation or clearly labeled appraisal",
+      "evidence_ids": ["E001"],
+      "status": "reported"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "__REPLACE_ME__ exact original heading",
+      "anchor": "__REPLACE_ME__ actual heading block anchor",
+      "heading_kind": "original",
+      "summary": [
+        {
+          "text": "__REPLACE_ME__ section-faithful summary",
+          "evidence_ids": ["E001"],
+          "status": "reported"
+        }
+      ],
+      "facets": {
+        "purpose": [
+          {
+            "text": "__REPLACE_ME__ only if this section states a purpose",
+            "evidence_ids": ["E001"],
+            "status": "reported"
+          }
+        ]
+      },
+      "reusable_note": "__OPTIONAL__ concise reuse tip that introduces no new factual claim",
+      "transition": "__OPTIONAL__ relation to adjacent sections"
+    }
+  ],
+  "knowledge_points": [
+    {
+      "term": "__REPLACE_ME__ term/variable/method",
+      "aliases": ["__OPTIONAL__"],
+      "kind": "concept | variable | method | outcome | result | other",
+      "definition": "__REPLACE_ME__ grounded definition in note language",
+      "evidence_ids": ["E001"],
+      "section_id": "S01"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E001",
+      "anchor": "__REPLACE_ME__ actual anchor from blocks.jsonl, e.g. p003-b02 or b0012",
+      "kind": "text",
+      "quote": "__REPLACE_ME__ exact contiguous wording copied from that block__"
+    }
+  ],
+  "uncertainties": [
+    {
+      "type": "limitation",
+      "description": "__REPLACE_ME__ boundary/ambiguity/missing information",
+      "impact": "__REPLACE_ME__ what cannot be concluded",
+      "evidence_ids": ["E001"],
+      "needs_human": false
+    }
+  ],
+  "coverage": {
+    "full_text_read": false,
+    "reviewed_blocks": ["E001_ANCHOR_OR_REPLACE"],
+    "unread_or_unreadable_blocks": ["__REPLACE_OR_EMPTY_LIST__"],
+    "omitted_from_notes": []
+  },
+  "direct_answers": [],
+  "contract_outputs": {},
+  "change_log": [
+    {
+      "at": "__REPLACE_ME__ actual UTC time when draft changed__",
+      "change": "__REPLACE_ME__ actual change__"
+    }
+  ]
+}
